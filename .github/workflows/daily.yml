@@ -1,0 +1,23 @@
+name: daily prices
+on:
+  schedule: [{cron: "17 22 * * *"}]   # 6:17 am in Perth
+  workflow_dispatch:
+  push: {branches: [main]}
+permissions: {contents: write, pages: write, id-token: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env: {TZ: Australia/Perth, TRACKER_PUBLIC: "1"}
+    environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 app.py --no-open
+      - run: mkdir site && cp app.html site/index.html
+      - run: |
+          git config user.name "daily prices"
+          git config user.email "actions@users.noreply.github.com"
+          git add prices.csv && git commit -m "Daily prices" && git push || echo "no new prices"
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: pages
+        uses: actions/deploy-pages@v4

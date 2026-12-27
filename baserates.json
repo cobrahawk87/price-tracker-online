@@ -1,0 +1,211 @@
+[
+ {
+  "name": "Brent oil (daily)",
+  "from": "1987-05-20",
+  "to": "2026-12-22",
+  "rates": {
+   "1 month later": [
+    53,
+    9135
+   ],
+   "3 months later": [
+    53,
+    9092
+   ],
+   "3 years later": [
+    62,
+    8399
+   ]
+  }
+ },
+ {
+  "name": "Bitcoin (daily)",
+  "from": "2014-12-01",
+  "to": "2026-12-26",
+  "rates": {
+   "1 month later": [
+    57,
+    4344
+   ],
+   "3 months later": [
+    60,
+    4283
+   ],
+   "3 years later": [
+    100,
+    3278
+   ]
+  }
+ },
+ {
+  "name": "Arabica coffee (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    50,
+    418
+   ],
+   "3 months later": [
+    47,
+    416
+   ],
+   "3 years later": [
+    60,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Copper (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    55,
+    418
+   ],
+   "3 months later": [
+    57,
+    416
+   ],
+   "3 years later": [
+    60,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Iron ore (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    31,
+    418
+   ],
+   "3 months later": [
+    36,
+    416
+   ],
+   "3 years later": [
+    64,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Aluminium (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    53,
+    418
+   ],
+   "3 months later": [
+    53,
+    416
+   ],
+   "3 years later": [
+    57,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Nickel (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    48,
+    418
+   ],
+   "3 months later": [
+    48,
+    416
+   ],
+   "3 years later": [
+    56,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Uranium (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    50,
+    418
+   ],
+   "3 months later": [
+    52,
+    416
+   ],
+   "3 years later": [
+    58,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Wheat (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    48,
+    418
+   ],
+   "3 months later": [
+    49,
+    416
+   ],
+   "3 years later": [
+    54,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Palm oil (monthly average)",
+  "from": "1992-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    54,
+    418
+   ],
+   "3 months later": [
+    53,
+    416
+   ],
+   "3 years later": [
+    59,
+    383
+   ]
+  }
+ },
+ {
+  "name": "Wood (US lumber index) (monthly average)",
+  "from": "1990-01-01",
+  "to": "2026-11-01",
+  "rates": {
+   "1 month later": [
+    52,
+    442
+   ],
+   "3 months later": [
+    50,
+    440
+   ],
+   "3 years later": [
+    64,
+    407
+   ]
+  }
+ }
+]

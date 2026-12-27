@@ -1,0 +1,292 @@
+[
+ {
+  "name": "Brent oil",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 7.23,
+     "Average of last year": 16.15,
+     "Recent trend carries on": 7.45,
+     "Long-run growth": 7.22,
+     "Weighted recent average": 8.61,
+     "Drifts back to normal": 7.18,
+     "Average of four methods": 7.31
+    },
+    "tests": 415
+   },
+   "12": {
+    "miss": {
+     "No change": 27.47,
+     "Average of last year": 29.56,
+     "Recent trend carries on": 40.67,
+     "Long-run growth": 27.96,
+     "Weighted recent average": 27.64,
+     "Drifts back to normal": 26.74,
+     "Average of four methods": 26.92
+    },
+    "tests": 404
+   }
+  }
+ },
+ {
+  "name": "Arabica coffee",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 5.04,
+     "Average of last year": 13.41,
+     "Recent trend carries on": 5.1,
+     "Long-run growth": 5.07,
+     "Weighted recent average": 6.44,
+     "Drifts back to normal": 5.14,
+     "Average of four methods": 5.29
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 22.74,
+     "Average of last year": 25.79,
+     "Recent trend carries on": 33.24,
+     "Long-run growth": 23.94,
+     "Weighted recent average": 23.5,
+     "Drifts back to normal": 24.25,
+     "Average of four methods": 23.24
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Copper",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 4.27,
+     "Average of last year": 12.29,
+     "Recent trend carries on": 4.37,
+     "Long-run growth": 4.26,
+     "Weighted recent average": 5.88,
+     "Drifts back to normal": 4.38,
+     "Average of four methods": 4.55
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 21.42,
+     "Average of last year": 24.83,
+     "Recent trend carries on": 28.82,
+     "Long-run growth": 22.03,
+     "Weighted recent average": 21.95,
+     "Drifts back to normal": 22.29,
+     "Average of four methods": 21.56
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Iron ore",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 4.81,
+     "Average of last year": 12.41,
+     "Recent trend carries on": 5.23,
+     "Long-run growth": 4.89,
+     "Weighted recent average": 6.46,
+     "Drifts back to normal": 5.1,
+     "Average of four methods": 5.17
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 22.08,
+     "Average of last year": 26.48,
+     "Recent trend carries on": 29.08,
+     "Long-run growth": 22.47,
+     "Weighted recent average": 22.55,
+     "Drifts back to normal": 25.13,
+     "Average of four methods": 22.51
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Aluminium",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 3.68,
+     "Average of last year": 9.95,
+     "Recent trend carries on": 3.76,
+     "Long-run growth": 3.68,
+     "Weighted recent average": 4.84,
+     "Drifts back to normal": 3.7,
+     "Average of four methods": 3.85
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 16.5,
+     "Average of last year": 18.3,
+     "Recent trend carries on": 23.97,
+     "Long-run growth": 16.72,
+     "Weighted recent average": 16.83,
+     "Drifts back to normal": 15.59,
+     "Average of four methods": 16.27
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Nickel",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 6.25,
+     "Average of last year": 17.57,
+     "Recent trend carries on": 6.25,
+     "Long-run growth": 6.26,
+     "Weighted recent average": 8.55,
+     "Drifts back to normal": 6.31,
+     "Average of four methods": 6.63
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 29.37,
+     "Average of last year": 33.19,
+     "Recent trend carries on": 43.04,
+     "Long-run growth": 30.51,
+     "Weighted recent average": 29.86,
+     "Drifts back to normal": 28.33,
+     "Average of four methods": 29.08
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Uranium",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 4.46,
+     "Average of last year": 14.13,
+     "Recent trend carries on": 4.47,
+     "Long-run growth": 4.47,
+     "Weighted recent average": 6.35,
+     "Drifts back to normal": 4.7,
+     "Average of four methods": 4.85
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 25.16,
+     "Average of last year": 30.1,
+     "Recent trend carries on": 31.34,
+     "Long-run growth": 25.9,
+     "Weighted recent average": 25.92,
+     "Drifts back to normal": 27.08,
+     "Average of four methods": 25.68
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Wheat",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 5.22,
+     "Average of last year": 13.48,
+     "Recent trend carries on": 5.43,
+     "Long-run growth": 5.22,
+     "Weighted recent average": 6.65,
+     "Drifts back to normal": 5.33,
+     "Average of four methods": 5.48
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 22.94,
+     "Average of last year": 25.65,
+     "Recent trend carries on": 30.55,
+     "Long-run growth": 23.72,
+     "Weighted recent average": 23.28,
+     "Drifts back to normal": 22.92,
+     "Average of four methods": 22.84
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Palm oil",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 5.6,
+     "Average of last year": 15.2,
+     "Recent trend carries on": 5.69,
+     "Long-run growth": 5.58,
+     "Weighted recent average": 7.33,
+     "Drifts back to normal": 5.7,
+     "Average of four methods": 5.9
+    },
+    "tests": 358
+   },
+   "12": {
+    "miss": {
+     "No change": 25.6,
+     "Average of last year": 29.32,
+     "Recent trend carries on": 35.01,
+     "Long-run growth": 26.32,
+     "Weighted recent average": 26.24,
+     "Drifts back to normal": 24.42,
+     "Average of four methods": 25.38
+    },
+    "tests": 347
+   }
+  }
+ },
+ {
+  "name": "Wood",
+  "months": {
+   "1": {
+    "miss": {
+     "No change": 2.24,
+     "Average of last year": 5.64,
+     "Recent trend carries on": 2.29,
+     "Long-run growth": 2.24,
+     "Weighted recent average": 3.0,
+     "Drifts back to normal": 2.25,
+     "Average of four methods": 2.36
+    },
+    "tests": 382
+   },
+   "12": {
+    "miss": {
+     "No change": 9.23,
+     "Average of last year": 10.85,
+     "Recent trend carries on": 14.1,
+     "Long-run growth": 9.67,
+     "Weighted recent average": 9.46,
+     "Drifts back to normal": 8.86,
+     "Average of four methods": 9.16
+    },
+    "tests": 371
+   }
+  }
+ }
+]

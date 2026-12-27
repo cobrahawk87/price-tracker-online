@@ -1,0 +1,19 @@
+2026-12-27
+Today's caveats|These are uncertain guesses from limited sources, and new tanker attacks could push oil and petrol up.
+Perth unleaded|As needed|50%|You cannot sensibly store fuel, and oil swings both ways.
+Groceries|10%|90%|Food usually rises with inflation, but stocking up wastes money if it spoils.
+Coffee beans (traders' price)|15%|45%|Supply is recovering, but weather can change that quickly.
+Gold|No rating|60%|Learning forecast only, on weak evidence. I am not a licensed adviser.
+Silver|No rating|58%|Solar, electronics and investors; against: solar uses less silver.
+Copper|No rating|60%|Power grids and data centres; against: a global or china slowdown.
+Iron ore|No rating|43%|Chinese steelmaking; against: new supply from guinea.
+Aluminium|No rating|57%|Transport, building and power cables; against: more indonesian supply.
+Nickel|No rating|58%|Stainless steel, then batteries; against: indonesian surplus.
+Lithium|No rating|55%|Electric cars and grid batteries; against: new mines and restarts.
+Uranium|No rating|59%|More nuclear reactors; against: reactor delays or an accident.
+Data centres (fund price)|No rating|58%|AI and cloud computing; against: ai spending could slow.
+Water (Rivco share)|No rating|60%|Irrigated farms in the Murray-Darling; against: rain or policy changes.
+Wheat|No rating|57%|Food and animal feed; against: plenty of stock.
+Wood|No rating|55%|A possible US housing recovery; against: uS home building may fall in 2027.
+Palm oil|No rating|50%|Indonesia's biodiesel rule and El Nino; against: record stocks, weak China buying.
+Bitcoin|No rating|60%|Some fund buying returned; against: heavy 2026 selling and a steep fall.
