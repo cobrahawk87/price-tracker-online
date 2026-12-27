@@ -273,9 +273,11 @@ def take_tabs(items):
             '<input type="radio" name="take" id="t-demand"><label for="t-demand">Demand and price</label>'
             '<input type="radio" name="take" id="t-supply"><label for="t-supply">Demand vs supply</label>'
             '<input type="radio" name="take" id="t-results"><label for="t-results">Forecasting results</label>'
-            "<div id=p-buy>%s</div><div id=p-watch>%s</div><div id=p-demand>%s</div><div id=p-supply>%s</div><div id=p-results>%s</div></div>") % (
+            '<input type="radio" name="take" id="t-chains"><label for="t-chains">Demand chains</label>'
+            '<input type="radio" name="take" id="t-forecast"><label for="t-forecast">Demand forecast</label>'
+            "<div id=p-buy>%s</div><div id=p-watch>%s</div><div id=p-demand>%s</div><div id=p-supply>%s</div><div id=p-results>%s</div><div id=p-chains>%s</div><div id=p-forecast>%s</div></div>") % (
         take_table(buy, ("Item", "Worth buying now", "Higher in 3 years", "Why")),
-        take_table([[c[0], c[2], c[3]] for c in watch], ("Price", "Higher in 3 years", "Why")), demand_table(), supply_table(), results.panel())
+        take_table([[c[0], c[2], c[3]] for c in watch], ("Price", "Higher in 3 years", "Why")), demand_table(), supply_table(), results.panel(), results.chains(), results.demand_forecasts())
 
 
 def status(window, updated, updating):
@@ -321,7 +323,7 @@ def page(messages, window=False, notice="", updated=None, updating=False):
 .big{font-size:30px;margin:0}.dim{opacity:.65;font-size:13px}svg{width:100%%;height:50px}polyline{fill:none;stroke:#3a9d7a;stroke-width:2}
 table{border-collapse:collapse;width:100%%}th,td{border-top:1px solid #8886;padding:7px 10px 7px 0;text-align:left;vertical-align:top}th{font-weight:600}.tabs>input{position:absolute;opacity:0}.tabs>label{display:inline-block;padding:6px 14px;cursor:pointer;border-bottom:3px solid transparent}
 .tabs>input:checked+label{border-color:#3a9d7a;font-weight:600}.tabs>input:focus-visible+label{outline:2px solid #3a9d7a}.tabs>div{display:none}
-#t-buy:checked~#p-buy,#t-watch:checked~#p-watch,#t-demand:checked~#p-demand,#t-supply:checked~#p-supply,#t-results:checked~#p-results{display:block}header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+#t-buy:checked~#p-buy,#t-watch:checked~#p-watch,#t-demand:checked~#p-demand,#t-supply:checked~#p-supply,#t-results:checked~#p-results,#t-chains:checked~#p-chains,#t-forecast:checked~#p-forecast{display:block}header{display:flex;justify-content:space-between;align-items:center;gap:12px}
 button:not(th button){font:inherit;padding:4px 14px;border:1px solid #3a9d7a;border-radius:6px;background:#3a9d7a;color:#fff;cursor:pointer}
 input[type=number]{font:inherit;width:4.5em;padding:3px 6px}form{margin:0;white-space:nowrap}th button{all:unset;cursor:pointer}th button:hover{text-decoration:underline}th button:focus-visible{outline:2px solid #3a9d7a}
 th[aria-sort=descending] button::after{content:" \\25BC"}th[aria-sort=ascending] button::after{content:" \\25B2"}
