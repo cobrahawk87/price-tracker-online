@@ -1757,3 +1757,4 @@ fetched,series,period,value,unit,source
 2026-12-27,bitcoin,2026-12-24,49873.28,US$,"FRED (Coinbase), daily"
 2026-12-27,bitcoin,2026-12-25,49303.86,US$,"FRED (Coinbase), daily"
 2026-12-27,bitcoin,2026-12-26,49206.2,US$,"FRED (Coinbase), daily"
+2026-12-28,perth_ulp_average,2026-12-28,197.4,c/L,"FuelWatch, 450 stations"
