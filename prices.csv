@@ -1774,3 +1774,5 @@ fetched,series,period,value,unit,source
 2026-12-31,bitcoin,2026-12-30,51487.33,US$,"FRED (Coinbase), daily"
 2027-01-01,bitcoin,2026-12-30,49315.76,US$,"FRED (Coinbase), daily"
 2027-01-01,bitcoin,2026-12-31,49181.15,US$,"FRED (Coinbase), daily"
+2027-01-02,bitcoin,2026-12-31,47320.01,US$,"FRED (Coinbase), daily"
+2027-01-02,bitcoin,2027-01-01,46850.35,US$,"FRED (Coinbase), daily"
